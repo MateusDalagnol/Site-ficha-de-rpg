@@ -1,5 +1,5 @@
 let usuarioLogado = sessionStorage.getItem('usuarioLogado');
-let usuarioLogadoAdm = sessionStorage.getItem('usuarioLogadoAdm');
+let usuarioLogado1 = sessionStorage.getItem('usuarioLogadoAdm');
 
 if(!usuarioLogadoAdm){
     window.location.href = "../html/index.html";

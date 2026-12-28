@@ -1,0 +1,14 @@
+# Senhas e chaves: nunca enviar
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+key.properties
+secrets.properties
+db.properties
+local.properties
+google-services.json

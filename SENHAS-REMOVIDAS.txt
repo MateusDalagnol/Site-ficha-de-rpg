@@ -1,0 +1,7 @@
+As senhas foram retiradas deste repositorio. Nenhum valor aparece aqui.
+
+Arquivo: Site/script/script.js
+Campos retirados: email e senha dos 3 usuarios da lista
+
+Para testar o login, troque PREENCHA_AQUI por e-mails e senhas inventados.
+Senha escrita no codigo de um site fica visivel para qualquer pessoa: nao use uma senha real.
